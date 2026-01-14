@@ -1,0 +1,122 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  background: #333;
+  font-size: 1.2em;
+  font-weight: 600;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+/* WRAPPER (Keeps left + right side aligned) */
+.wrapper {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* this is  left side (PRODUCT LIST)  */
+#products {
+  width: 50%;
+  min-height: 500px;
+  border-radius: 8px;
+  border: 3px solid #000;
+  background: #fff;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* PRODUCT Card  */
+.card {
+  width: 100%;
+  background: #fff;
+  border-radius: 10px;
+  border: 2px solid #333;
+  margin-bottom: 25px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.prodImage {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 3px solid #333;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.card h1 {
+  font-size: 1.2em;
+  margin: 5px 0;
+}
+
+.card h2 {
+  font-size: 1em;
+  margin-bottom: 12px;
+}
+
+.cartButton {
+  width: 160px;
+  height: 40px;
+  background: rgb(85, 0, 255);
+  border-radius: 8px;
+  border: 2px solid #333;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 700;
+}
+
+.cartButton:hover {
+  background: #5d012c;
+  color: #fff;
+}
+
+/* This is RGHT Side (CART ITEMS) */
+#items {
+  width: 50%;
+  min-height: 500px;
+  border-radius: 8px;
+  border: 3px solid #000;
+  background: #aaa;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.lineItem {
+  width: 100%;
+  background: #fff;
+  margin-bottom: 10px;
+  padding: 30px;
+  border-radius: 6px;
+}
+
+.nameItem {
+  width: 50%;
+  float: left;
+}
+
+.priceItem {
+  width: 50%;
+  float: left;
+  text-align: right;
+}
+
+.totalItem {
+  width: 100%;
+  background: #777;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: right;
+}
